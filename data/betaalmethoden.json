@@ -1,0 +1,380 @@
+[
+  {
+    "casino": "BetMGM",
+    "domein": "betmgm.nl",
+    "methode": "Trustly",
+    "bewijs": "logo",
+    "fragment": "Trustly",
+    "bron_url": "https://betmgm.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "BetMGM",
+    "domein": "betmgm.nl",
+    "methode": "iDEAL",
+    "bewijs": "logo",
+    "fragment": "Ideal",
+    "bron_url": "https://betmgm.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "711",
+    "domein": "711.nl",
+    "methode": "PayPal",
+    "bewijs": "tekst",
+    "fragment": ", waaronder iDEAL, creditcard en PayPal.",
+    "bron_url": "https://711.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "711",
+    "domein": "711.nl",
+    "methode": "Wero",
+    "bewijs": "tekst",
+    "fragment": "iDEAL | Wero Casino",
+    "bron_url": "https://711.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "711",
+    "domein": "711.nl",
+    "methode": "iDEAL",
+    "bewijs": "tekst",
+    "fragment": "iDEAL | Wero Casino",
+    "bron_url": "https://711.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Fair Play Online Casino",
+    "domein": "fairplaycasino.nl",
+    "methode": "iDEAL",
+    "bewijs": "logo",
+    "fragment": "Online Casino iDeal",
+    "bron_url": "https://fairplaycasino.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "888",
+    "domein": "888.nl",
+    "methode": "Mastercard",
+    "bewijs": "tekst",
+    "fragment": "opnemen via onder andere iDEAL, Visa, MasterCard en bankoverschrijving. Alle betalingen worden",
+    "bron_url": "https://888.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "888",
+    "domein": "888.nl",
+    "methode": "Visa",
+    "bewijs": "tekst",
+    "fragment": "en opnemen via onder andere iDEAL, Visa, MasterCard en bankoverschrijving. Alle betalingen",
+    "bron_url": "https://888.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "888",
+    "domein": "888.nl",
+    "methode": "iDEAL",
+    "bewijs": "tekst",
+    "fragment": "storten en opnemen via onder andere iDEAL, Visa, MasterCard en bankoverschrijving. Alle",
+    "bron_url": "https://888.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Starcasino",
+    "domein": "starcasino.nl",
+    "methode": "Wero",
+    "bewijs": "tekst",
+    "fragment": "iDEAL | Wero, instant uitbetaling",
+    "bron_url": "https://starcasino.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Starcasino",
+    "domein": "starcasino.nl",
+    "methode": "iDEAL",
+    "bewijs": "tekst",
+    "fragment": "iDEAL | Wero, instant uitbetaling",
+    "bron_url": "https://starcasino.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Hard Rock Casino",
+    "domein": "hardrockcasino.nl",
+    "methode": "iDEAL",
+    "bewijs": "tekst",
+    "fragment": "iDeal",
+    "bron_url": "https://hardrockcasino.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Jacks.nl",
+    "domein": "jacks.nl",
+    "methode": "PayPal",
+    "bewijs": "logo",
+    "fragment": "Paypal Icon PP",
+    "bron_url": "https://jacks.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Jacks.nl",
+    "domein": "jacks.nl",
+    "methode": "iDEAL",
+    "bewijs": "tekst",
+    "fragment": "Online Casino iDEAL",
+    "bron_url": "https://jacks.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "LeoVegas",
+    "domein": "leovegas.nl",
+    "methode": "Trustly",
+    "bewijs": "logo",
+    "fragment": "Trustly",
+    "bron_url": "https://leovegas.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "LeoVegas",
+    "domein": "leovegas.nl",
+    "methode": "Wero",
+    "bewijs": "tekst",
+    "fragment": "iDEAL | Wero",
+    "bron_url": "https://leovegas.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "LeoVegas",
+    "domein": "leovegas.nl",
+    "methode": "iDEAL",
+    "bewijs": "logo",
+    "fragment": "Ideal",
+    "bron_url": "https://leovegas.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "One Casino",
+    "domein": "nl.onecasino.com",
+    "methode": "iDEAL",
+    "bewijs": "tekst",
+    "fragment": "Veilig betalen met iDEAL of creditcard",
+    "bron_url": "https://nl.onecasino.com/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Unibet",
+    "domein": "unibet.nl",
+    "methode": "Brite",
+    "bewijs": "logo",
+    "fragment": "brite.svg",
+    "bron_url": "https://unibet.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Unibet",
+    "domein": "unibet.nl",
+    "methode": "Mastercard",
+    "bewijs": "logo",
+    "fragment": "MasterCardWhite",
+    "bron_url": "https://unibet.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Unibet",
+    "domein": "unibet.nl",
+    "methode": "PayPal",
+    "bewijs": "logo",
+    "fragment": "PayPalWhite",
+    "bron_url": "https://unibet.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Unibet",
+    "domein": "unibet.nl",
+    "methode": "Paysafecard",
+    "bewijs": "logo",
+    "fragment": "paysafecard.svg",
+    "bron_url": "https://unibet.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Unibet",
+    "domein": "unibet.nl",
+    "methode": "Trustly",
+    "bewijs": "logo",
+    "fragment": "Trustly_new_logo",
+    "bron_url": "https://unibet.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Unibet",
+    "domein": "unibet.nl",
+    "methode": "Visa",
+    "bewijs": "logo",
+    "fragment": "visa-logo.svg",
+    "bron_url": "https://unibet.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Winz",
+    "domein": "winz.nl",
+    "methode": "Mastercard",
+    "bewijs": "tekst",
+    "fragment": "bijgewerkt. Daarnaast accepteren wij Visa en Mastercard voor spelers die liever met",
+    "bron_url": "https://winz.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Winz",
+    "domein": "winz.nl",
+    "methode": "Visa",
+    "bewijs": "tekst",
+    "fragment": "je saldo bijgewerkt. Daarnaast accepteren wij Visa en Mastercard voor spelers die",
+    "bron_url": "https://winz.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Winz",
+    "domein": "winz.nl",
+    "methode": "iDEAL",
+    "bewijs": "tekst",
+    "fragment": "Storten met iDEAL",
+    "bron_url": "https://winz.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Kansino",
+    "domein": "kansino.nl",
+    "methode": "Wero",
+    "bewijs": "tekst",
+    "fragment": "iDEAL en Wero",
+    "bron_url": "https://kansino.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Kansino",
+    "domein": "kansino.nl",
+    "methode": "iDEAL",
+    "bewijs": "tekst",
+    "fragment": "iDEAL en Wero",
+    "bron_url": "https://kansino.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "TOTO Casino",
+    "domein": "casino.toto.nl",
+    "methode": "Mastercard",
+    "bewijs": "tekst",
+    "fragment": "Enkele betaalmethoden zijn iDEAL, Visa en Mastercard creditcards. Een overzicht van al",
+    "bron_url": "https://casino.toto.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "TOTO Casino",
+    "domein": "casino.toto.nl",
+    "methode": "Visa",
+    "bewijs": "tekst",
+    "fragment": "casino platform. Enkele betaalmethoden zijn iDEAL, Visa en Mastercard creditcards. Een overzicht",
+    "bron_url": "https://casino.toto.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "TOTO Casino",
+    "domein": "casino.toto.nl",
+    "methode": "iDEAL",
+    "bewijs": "tekst",
+    "fragment": "veilige casino platform. Enkele betaalmethoden zijn iDEAL, Visa en Mastercard creditcards. Een",
+    "bron_url": "https://casino.toto.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Getlucky (ComeOn!)",
+    "domein": "getlucky.nl",
+    "methode": "Mastercard",
+    "bewijs": "tekst",
+    "fragment": "Mastercard",
+    "bron_url": "https://getlucky.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Getlucky (ComeOn!)",
+    "domein": "getlucky.nl",
+    "methode": "PayPal",
+    "bewijs": "tekst",
+    "fragment": "PayPal",
+    "bron_url": "https://getlucky.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Getlucky (ComeOn!)",
+    "domein": "getlucky.nl",
+    "methode": "Visa",
+    "bewijs": "tekst",
+    "fragment": "Visa",
+    "bron_url": "https://getlucky.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Getlucky (ComeOn!)",
+    "domein": "getlucky.nl",
+    "methode": "iDEAL",
+    "bewijs": "tekst",
+    "fragment": "iDEAL",
+    "bron_url": "https://getlucky.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "ComeOn!",
+    "domein": "comeon.nl",
+    "methode": "Mastercard",
+    "bewijs": "tekst",
+    "fragment": "Mastercard",
+    "bron_url": "https://comeon.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "ComeOn!",
+    "domein": "comeon.nl",
+    "methode": "Visa",
+    "bewijs": "tekst",
+    "fragment": "VISA",
+    "bron_url": "https://comeon.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "ComeOn!",
+    "domein": "comeon.nl",
+    "methode": "iDEAL",
+    "bewijs": "tekst",
+    "fragment": "iDEAL",
+    "bron_url": "https://comeon.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Zebet",
+    "domein": "zebet.nl",
+    "methode": "Mastercard",
+    "bewijs": "tekst",
+    "fragment": "iDeal | visa | masterCard",
+    "bron_url": "https://zebet.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Zebet",
+    "domein": "zebet.nl",
+    "methode": "Visa",
+    "bewijs": "tekst",
+    "fragment": "iDeal | visa | masterCard",
+    "bron_url": "https://zebet.nl/",
+    "gelezen_op": "2026-12-15"
+  },
+  {
+    "casino": "Zebet",
+    "domein": "zebet.nl",
+    "methode": "iDEAL",
+    "bewijs": "tekst",
+    "fragment": "iDeal | visa | masterCard",
+    "bron_url": "https://zebet.nl/",
+    "gelezen_op": "2026-12-15"
+  }
+]
