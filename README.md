@@ -9,19 +9,19 @@ creditcard”. Per regel staat het casino, de methode, de pagina waar we het laz
 Het is dus geen volledige lijst van wat een casino accepteert. Een methode die niet op de openingspagina staat, kan er toch
 zijn, en een logo kan blijven staan terwijl de methode weg is. Wil je zeker zijn, kijk dan bij het casino zelf.
 
-## Wat erin zit
+## Bestanden in deze repository
 
-| Bestand | Inhoud |
+| Pad | Wat het bevat |
 |---|---|
 | `data/betaalmethoden.json` | Eén regel per casino en methode. |
 | `data/betaalmethoden.csv` | Dezelfde regels als CSV (UTF-8, komma). |
 | `data/casinos.json` | Welke casino's we probeerden te lezen, welke pagina's, en wat de uitkomst was (ook waarom een casino ontbreekt). |
 | `data/wijzigingen.json` | Het verschil met de vorige lezing: welke methoden erbij of weg zijn. |
-| `scripts/bijwerken.py` | Leest de pagina's en schrijft bovenstaande bestanden. |
+| `scripts/bijwerken.py` | Haalt de casinopagina's op en maakt daarmee de bestanden hierboven. |
 
-Velden per regel:
+De kolommen van een regel:
 
-| Veld | Betekenis |
+| Kolom | Toelichting |
 |---|---|
 | `casino`, `domein` | Naam van het casino en zijn Nederlandse domein. |
 | `methode` | Naam van de betaalmethode, in één vaste schrijfwijze (bijvoorbeeld `iDEAL`, `Mastercard`). |
@@ -38,12 +38,12 @@ onder meer: de pagina geeft zonder JavaScript geen tekst (de pagina is dan te le
 met HTTP 403, of `robots.txt` noemt een AI-agent bij naam. Zo'n site lezen we niet, en andere sites ook niet als
 `robots.txt` ons de pagina verbiedt.
 
-## Zo houden we het actueel
+## Bijwerken
 
 ```
 python -I scripts/bijwerken.py --dry-run     # toon wat er verandert, schrijf niets
 python -I scripts/bijwerken.py --schrijf     # lees alle casino's en schrijf de bestanden
-python -I scripts/bijwerken.py --csv         # CSV opnieuw maken uit de JSON
+python -I scripts/bijwerken.py --csv         # de CSV opnieuw opbouwen uit de JSON
 ```
 
 Het programma haalt per casino de pagina's uit `data/casinos.json` op, laat scripts, stijlen en JSON buiten beschouwing en zoekt
@@ -54,12 +54,12 @@ voordat je het overneemt. We lezen eens per maand.
 Alleen de standaardbibliotheek van Python 3. Hoogstens één verzoek per seconde, een eigen User-Agent, `robots.txt` gevolgd. Staat
 `ALL_PROXY` op een `socks5h://`-adres, dan loopt het verkeer via `curl`. Tests: `python -m unittest discover -s tests`.
 
-## Bron en licentie
+## Waar de gegevens vandaan komen
 
 - De regels komen van de openbare pagina's van de casino's zelf; de link naar die pagina staat bij elke regel. We nemen de
   pagina's niet over, alleen een naam en een kort fragment.
-- Gegevens en tekst: [Creative Commons Naamsvermelding 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
-  Code: [MIT](LICENSE).
+- De data en de tekst staan onder [CC BY 4.0 Naamsvermelding](https://creativecommons.org/licenses/by/4.0/); het script
+  staat onder de [MIT-licentie](LICENSE).
 - Noem bij hergebruik “onlinecasinozondercruks.io”.
 
 Fouten of een casino dat ontbreekt: meld het via een issue. In deze repository staan geen aanbevelingen, aanbiedingen of
