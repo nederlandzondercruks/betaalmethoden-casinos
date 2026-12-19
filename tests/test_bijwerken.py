@@ -64,6 +64,18 @@ class Bouwen(unittest.TestCase):
         self.assertEqual({r["domein"] for r in rijen}, {"a.nl"})
         self.assertEqual([c for c in uit if c["domein"] == "c.nl"][0]["reden"], "HTTP 403")
 
+    def test_mislukte_lezing_houdt_regels_en_stand(self):
+        oud = [{"casino": "A", "domein": "a.nl", "methode": "iDEAL", "gelezen_op": "2026-12-16"},
+               {"casino": "B", "domein": "b.nl", "methode": "Visa", "gelezen_op": "2026-12-16"}]
+        casinos = [{"casino": "A", "domein": "a.nl", "paginas": ["https://a.nl/"], "status": "gelezen", "gelezen_op": "2026-12-16"},
+                   {"casino": "B", "domein": "b.nl", "paginas": ["https://b.nl/"], "status": "gelezen", "gelezen_op": "2026-12-16"}]
+        pagina = {"https://a.nl/": (200, "<p>kort</p>"), "https://b.nl/": (503, "")}
+        rijen, uit = bw.bouw(casinos, lambda u: pagina[u], "2026-12-18", oud)
+        self.assertEqual(rijen, oud)
+        self.assertEqual({c["domein"]: (c["status"], c["gelezen_op"], c["niet_nagelezen_op"]) for c in uit},
+                         {"a.nl": ("gelezen", "2026-12-16", "2026-12-18"), "b.nl": ("gelezen", "2026-12-16", "2026-12-18")})
+        self.assertEqual(bw.verschil(oud, rijen), {"erbij": [], "weg": []})
+
     def test_verschil(self):
         oud = [{"domein": "a.nl", "methode": "iDEAL"}, {"domein": "a.nl", "methode": "Visa"}]
         nieuw = [{"domein": "a.nl", "methode": "iDEAL"}, {"domein": "a.nl", "methode": "Wero"}]
