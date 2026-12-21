@@ -6,7 +6,7 @@
       "https://betmgm.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://betmgm.nl/"
     ]
@@ -18,7 +18,7 @@
       "https://711.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://711.nl/"
     ]
@@ -31,7 +31,7 @@
     ],
     "status": "niet gelezen",
     "reden": "de pagina heeft geen leesbare tekst in de HTML (JavaScript)",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://betcity.nl/"
     ]
@@ -44,7 +44,7 @@
     ],
     "status": "niet gelezen",
     "reden": "de pagina heeft geen leesbare tekst in de HTML (JavaScript)",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://bingoal.nl/"
     ]
@@ -78,7 +78,7 @@
       "https://fairplaycasino.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://fairplaycasino.nl/"
     ]
@@ -90,7 +90,7 @@
       "https://888.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://888.nl/"
     ]
@@ -102,7 +102,7 @@
       "https://starcasino.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://starcasino.nl/"
     ]
@@ -122,11 +122,9 @@
       "https://hollandcasino.nl/"
     ],
     "status": "niet gelezen",
-    "reden": "de pagina heeft geen leesbare tekst in de HTML (JavaScript)",
+    "reden": "robots.txt geeft een serverfout",
     "gelezen_op": "2026-12-18",
-    "gelezen_paginas": [
-      "https://hollandcasino.nl/"
-    ]
+    "gelezen_paginas": []
   },
   {
     "casino": "Hard Rock Casino",
@@ -135,7 +133,7 @@
       "https://hardrockcasino.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://hardrockcasino.nl/"
     ]
@@ -147,7 +145,7 @@
       "https://jacks.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://jacks.nl/"
     ]
@@ -159,7 +157,7 @@
       "https://leovegas.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://leovegas.nl/"
     ]
@@ -172,7 +170,7 @@
     ],
     "status": "niet gelezen",
     "reden": "de pagina heeft geen leesbare tekst in de HTML (JavaScript)",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://lucky7casino.nl/"
     ]
@@ -184,7 +182,7 @@
       "https://ggpoker.nl/"
     ],
     "status": "gelezen, geen methode genoemd",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://ggpoker.nl/"
     ]
@@ -196,7 +194,7 @@
       "https://nl.onecasino.com/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://nl.onecasino.com/"
     ]
@@ -208,7 +206,7 @@
       "https://unibet.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://unibet.nl/"
     ]
@@ -220,7 +218,7 @@
       "https://winz.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://winz.nl/"
     ]
@@ -232,7 +230,7 @@
       "https://kansino.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://kansino.nl/"
     ]
@@ -245,7 +243,7 @@
     ],
     "status": "niet gelezen",
     "reden": "de pagina heeft geen leesbare tekst in de HTML (JavaScript)",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://vbet.nl/"
     ]
@@ -257,7 +255,7 @@
       "https://betnation.nl/"
     ],
     "status": "gelezen, geen methode genoemd",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://betnation.nl/"
     ]
@@ -270,7 +268,7 @@
     ],
     "status": "niet gelezen",
     "reden": "de pagina heeft geen leesbare tekst in de HTML (JavaScript)",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://tonybet.nl/"
     ]
@@ -282,7 +280,7 @@
       "https://casino.toto.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://casino.toto.nl/"
     ]
@@ -294,7 +292,7 @@
       "https://getlucky.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://getlucky.nl/"
     ]
@@ -306,7 +304,7 @@
       "https://comeon.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://comeon.nl/"
     ]
@@ -329,7 +327,7 @@
       "https://zebet.nl/"
     ],
     "status": "gelezen",
-    "gelezen_op": "2026-12-18",
+    "gelezen_op": "2026-12-21",
     "gelezen_paginas": [
       "https://zebet.nl/"
     ]
